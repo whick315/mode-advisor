@@ -80,7 +80,13 @@ the panel says so at the bottom, and you can always override it.
 
 ## Install
 
-From a local checkout:
+From the published repository:
+
+```sh
+dsh plugin --profile <your-profile> add github:whick315/mode-advisor
+```
+
+Or from a local checkout:
 
 ```sh
 dsh plugin --profile <your-profile> add link:<absolute-path-to-this-directory>
@@ -88,9 +94,6 @@ dsh plugin --profile <your-profile> add link:<absolute-path-to-this-directory>
 
 Then restart the host once so the bundle loads into the profile. The sidebar
 entry and the composer hint appear on the next start.
-
-Once the repository is published, the same command accepts
-`github:<owner>/mode-advisor`.
 
 Uninstall:
 

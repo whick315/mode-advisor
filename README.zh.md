@@ -66,15 +66,19 @@ mode-advisor 把这个判断提前到输入阶段。
 
 ## 安装
 
-在本地目录上安装：
+从已发布的仓库安装：
+
+```sh
+dsh plugin --profile <你的 profile> add github:whick315/mode-advisor
+```
+
+或在本地目录上安装：
 
 ```sh
 dsh plugin --profile <你的 profile> add link:<本目录绝对路径>
 ```
 
 装好后重启一次宿主，插件才会被载入 profile。下次启动就能看到左侧栏入口与输入框提示。
-
-仓库发布之后，同样的命令可以写成 `github:<owner>/mode-advisor`。
 
 卸载：
 
