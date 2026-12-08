@@ -30,6 +30,13 @@ use [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   the installed `app.asar`, so `dsh.client.inject` can name real package ids.
 - `@deepseek-ai/dsh-client-ui-layout` in `dsh.client.inject`.
 
+### Publishing
+
+- Source published at <https://github.com/whick315/mode-advisor>; install with
+  `dsh plugin --profile <profile> add github:whick315/mode-advisor`.
+- Curated-list entry submitted to `awesome-dsh-plugin/awesome-dsh-plugin`
+  (pull request #21719) as `data/plugins/whick315__mode-advisor.yml`.
+
 ## [1.0.0] - 2026-12-08
 
 ### Added

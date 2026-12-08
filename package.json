@@ -4,6 +4,14 @@
   "description": "Judge which DeepSeek Harness mode (Standard, PTC, Minimal, Create) fits a task before you send it, with a sidebar panel and a live hint under the composer.",
   "license": "MIT",
   "author": "mode-advisor contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whick315/mode-advisor.git"
+  },
+  "homepage": "https://github.com/whick315/mode-advisor",
+  "bugs": {
+    "url": "https://github.com/whick315/mode-advisor/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
