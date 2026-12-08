@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "模式顾问",
+    "description": "开始对话前判断任务适合标准、PTC、极简还是创造模式，并在输入框下方给出提示。",
+    "detail": "docs/DETAIL.md"
+  }
+}

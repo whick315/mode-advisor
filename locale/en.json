@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mode advisor",
+    "description": "Judge whether a task fits Standard, PTC, Minimal, or Create mode before you send it, with a hint below the composer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

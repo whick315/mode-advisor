@@ -1,0 +1,16 @@
+# Draft entry for the awesome-dsh-plugin list.
+#
+# Do not submit this file. Copy it to a fork of
+# https://github.com/awesome-dsh-plugin/awesome-dsh-plugin as
+#   data/plugins/<owner>__mode-advisor.yml
+# after replacing every <owner>. Also requires the repository to declare
+# dsh.bundle (it does), carry the `dsh-plugin` topic, and be at least one day
+# old before CI accepts it.
+
+url: https://github.com/<owner>/mode-advisor
+name: <owner>/mode-advisor
+category: ui
+description:
+  en: "Judges which DeepSeek Harness mode (Standard, PTC, Minimal, Create) fits a task before you send it, with a sidebar panel and a live hint under the composer."
+  zh: "发送前判断任务适合哪种 DSH 模式（标准、PTC、极简、创造），提供左侧栏面板与输入框下方的实时提示。"
+icon: https://raw.githubusercontent.com/<owner>/mode-advisor/main/assets/icon-180.png
