@@ -1,9 +1,11 @@
 # mode-advisor
 
-**Judge which DeepSeek Harness mode fits a task before you send it.**
+**Stop picking an agent mode by vibe. Get a second opinion in the two seconds
+before you press Enter.**
 
-A sidebar panel plus a live hint under the composer. No model calls, no network,
-no configuration.
+A sidebar panel and a one-line hint under the composer score your draft against
+the four modes — Standard, PTC, Minimal, Create — and name the one to switch to.
+Local heuristics: no model calls, no network, no configuration.
 
 [中文说明](README.zh.md) · [更新日志](CHANGELOG.md)
 

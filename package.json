@@ -1,7 +1,7 @@
 {
   "name": "mode-advisor",
   "version": "1.1.0",
-  "description": "Judge which DeepSeek Harness mode (Standard, PTC, Minimal, Create) fits a task before you send it, with a sidebar panel and a live hint under the composer.",
+  "description": "Stop picking an agent mode by vibe: scores your task against Standard, PTC, Minimal and Create before you send it, then names the one to switch to.",
   "license": "MIT",
   "author": "mode-advisor contributors",
   "repository": {
